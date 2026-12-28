@@ -1,16 +1,18 @@
 .header{
-    background: transparent;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.78), transparent);
     padding: 16px 0;
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     z-index: 1000;
-    backdrop-filter: blur(30px);
+    backdrop-filter: blur(10px);
     transition: background-color 0.4s ease;
-    /* background-color: black; */
 }
 
+.scrolled {
+    background-color: rgba(20, 20, 20, 0.96);
+}
 
 
 .container {
@@ -26,11 +28,12 @@
 
 .logo {
     flex-shrink: 0;
-    width: 100px;
-    height: 30px;
-    display: flex;
-    align-items: center;
-    cursor: pointer;
+    color: #e50914;
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: -2px;
+    line-height: 1;
+    text-decoration: none;
 }
 
 .logo:hover{
@@ -48,7 +51,7 @@
     color: #f5f5f1;
     text-decoration: none;
     font-size: 14px;
-    font-weight: 500px;
+    font-weight: 500;
     transition: color 0.3s ease;
     white-space: nowrap;
 }
@@ -81,7 +84,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: color 0.3 ease;
+    transition: color 0.3s ease;
 }
 
 .searchButton:hover {
@@ -116,7 +119,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: color 0.3  ease;
+    transition: color 0.3s ease;
 }
 
 .iconButton:hover{
@@ -147,7 +150,7 @@
     cursor: pointer;
     padding: 4px 8px;
     border-radius: 4px;
-    transition: all 0.3 ease;
+    transition: all 0.3s ease;
 }
 
 .profileButton:hover {

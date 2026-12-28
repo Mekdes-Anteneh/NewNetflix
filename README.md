@@ -1,51 +1,34 @@
+# Netflix Clone
 
-Hi team,
+A responsive Netflix-inspired frontend built with React and Vite. The catalog
+uses local image assets and works without an API key or backend.
 
-To get started with our React project, please follow these steps:
+## Run locally
 
-1. Install Git and Node.js on your computer.
-2. Open VS Code and its terminal.
-3. Clone our GitHub repository:
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-4. Enter the project folder:
-
-```bash
-cd Netflix-clone-frontend
-```
-
-5. Install all project dependencies:
+Install Node.js, then run these commands from this project directory:
 
 ```bash
 npm install
-```
-
-6. Start the React development server:
-
-```bash
 npm run dev
 ```
 
-7. Before working, create your own branch:
+## Build and preview
 
 ```bash
- git switch -c your-branch-name
+npm run build
+npm run preview
 ```
 
-8. After completing your work, commit and push your changes:
+Vite writes the production site to `dist/`. Preview the production build locally
+with `npm run preview` before deploying it.
 
-```bash
-git add .
-git commit -m "Describe your changes"
-git push -u origin feature/your-name
-```
+## Deploy
 
-9. Open GitHub and create a Pull Request targeting the `main` branch.
+For Netlify, Vercel, or another static host, configure:
 
-Please do not push directly to `main`. All changes must go through Pull Requests and approval.
+- Build command: `npm run build`
+- Publish/output directory: `dist`
 
- Don't forget to create your own git branch.
-Thank you !
+The relative asset base also supports deployment under a subpath. No server
+environment variables are required. The site is a frontend-only demo; playback,
+accounts, and remote catalog data are not connected to a service.
